@@ -1,0 +1,36 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="mb-4">Technical Dashboard</h2>
+
+<div class="row">
+
+    <div class="col-md-4">
+        <div class="card text-white bg-info mb-3 shadow">
+            <div class="card-body">
+                <h5 class="card-title">Assigned Complaints</h5>
+                <h2>@ViewBag.Assigned</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card text-white bg-warning mb-3 shadow">
+            <div class="card-body">
+                <h5 class="card-title">In Progress</h5>
+                <h2>@ViewBag.InProgress</h2>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card text-white bg-success mb-3 shadow">
+            <div class="card-body">
+                <h5 class="card-title">Resolved</h5>
+                <h2>@ViewBag.Resolved</h2>
+            </div>
+        </div>
+    </div>
+
+</div>

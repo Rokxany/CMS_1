@@ -1,0 +1,33 @@
+﻿@model CMS_1.Models.Complaint
+
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Assign Complaint</h2>
+
+<div class="card shadow">
+    <div class="card-body">
+
+        <form method="post">
+
+            <input type="hidden" name="ComplaintID" value="@Model.ComplaintID" />
+
+            <div class="mb-3">
+                <label>Complaint Title</label>
+                <input type="text" class="form-control" value="@Model.Title" disabled />
+            </div>
+
+            <div class="mb-3">
+                <label>Assign To Technical User</label>
+                @Html.DropDownList("AssignedTo", ViewBag.TechList as SelectList, "Select Technician", new { @class = "form-control" })
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">
+                Assign Complaint
+            </button>
+
+        </form>
+
+    </div>
+</div>

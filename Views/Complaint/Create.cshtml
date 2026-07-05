@@ -1,0 +1,28 @@
+﻿@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="mb-4">Launch Complaint</h2>
+
+<div class="card shadow">
+    <div class="card-body">
+
+        @using (Html.BeginForm("Create", "Complaint", FormMethod.Post))
+        {
+            <div class="mb-3">
+                <label>Title</label>
+                <input type="text" name="Title" class="form-control" placeholder="Enter complaint title" required />
+            </div>
+
+            <div class="mb-3">
+                <label>Description</label>
+                <textarea name="Description" class="form-control" rows="5" placeholder="Describe your issue..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">
+                Submit Complaint
+            </button>
+        }
+
+    </div>
+</div>
